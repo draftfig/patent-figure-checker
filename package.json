@@ -1,0 +1,48 @@
+{
+  "name": "patent-figure-checker",
+  "version": "1.0.0",
+  "description": "Zero-dependency patent drawing compliance checker for USPTO (37 CFR § 1.84), EPO/PCT, CNIPA, JPO, and KIPO: validates 300 DPI resolution, official margins, pure B&W ink, CAD viewport shading, and 3.2 mm reference numeral height.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "patent",
+    "patent-drawing",
+    "uspto",
+    "37-cfr-1-84",
+    "epo",
+    "pct",
+    "cnipa",
+    "jpo",
+    "kipo",
+    "compliance-checker",
+    "cad",
+    "dpi",
+    "svg",
+    "zero-dependencies"
+  ],
+  "author": "DraftFig <support@draftfig.com>",
+  "license": "MIT",
+  "homepage": "https://draftfig.com/figure-checker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/draftfig/patent-figure-checker.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
