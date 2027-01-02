@@ -108,6 +108,12 @@ if (report.overall === 'fail') {
 - **Patent Diagram & Block Flowchart Generator**: [https://draftfig.com/patent-diagram](https://draftfig.com/patent-diagram)
 - **USPTO / EPO / PCT Drawing Requirements & Examples**: [https://draftfig.com/patent-drawing-requirements](https://draftfig.com/patent-drawing-requirements) · [https://draftfig.com/examples](https://draftfig.com/examples)
 
+## Technical Guides & Community Profiles
+
+- **Engineering Deep Dive (DEV.to)**: [Client-Side 3D STEP to USPTO Patent Drawings in 600ms with OpenCascade WASM](https://dev.to/nico_yong_ee3106c5c3d8f35/client-side-3d-step-to-uspto-patent-drawings-in-600ms-with-opencascade-wasm-three-mesh-bvh-56f9)
+- **3D STEP CAD to USPTO Patent Drawings Guide (Blog)**: [https://draftfig.blogspot.com/2026/12/convert-3d-step-cad-to-uspto-patent-drawings.html](https://draftfig.blogspot.com/2026/12/convert-3d-step-cad-to-uspto-patent-drawings.html)
+- **Product Profiles**: [SaaSHub](https://www.saashub.com/draftfig) · [Indie Hackers](https://www.indiehackers.com/product/draftfig)
+
 ## License
 
 MIT © [DraftFig](https://draftfig.com/)
